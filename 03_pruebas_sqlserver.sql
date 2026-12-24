@@ -1,5 +1,4 @@
--- Ejecutar sobre inventario_sqlserver con autocommit y sin transacciones ajenas.
--- Pruebas temporales y restauración. DBeaver: seleccionar cada EXEC completo.
+-- Pruebas temporales y restauración.
 USE inventario_sqlserver;
 GO
 EXEC(N'
