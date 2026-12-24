@@ -1,4 +1,4 @@
--- Ejecutar como INVENTARIO_ORACLE. En DBeaver, seleccionar cada bloque
+-- Ejecutar como INVENTARIO_ORACLE.
 DECLARE
  v_antes NUMBER(12,2); v_insertado NUMBER(12,2);
  v_actualizado NUMBER(12,2); v_eliminado NUMBER(12,2);
